@@ -16,6 +16,6 @@ In addiction, to the usual behaviour of a remaster/reinstall system - like remas
 * cuckoo
 
 
-Becouse I'm working on [Proxmox VE](https://pve.proxmox.com/wiki/Main_Page), the partition schema is the same, so will be possible using it on Debian Stretch to add Proxmox VE repository and obtain, in this way a nice, customizable image of Proxmox VE developer workstation.
+Becouse I'm working on  a [Proxmox VE](https://pve.proxmox.com/wiki/Main_Page) developer workstation, the partition schema is the same as PVE, so will be possible using it on Debian Stretch to add Proxmox VE repository and obtain, in this way a nice, customizable image of Proxmox VE developer workstation.
 
 
