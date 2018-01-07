@@ -1,6 +1,11 @@
 # Welcome to the penguins-eggs wiki!
 
-I'm writing a remaster system using nodejs as language, and a  metaphora egg to illustrate the function of it.
+I'm writing a remaster system using nodejs as language, and the egg metaphora egg to illustrate the function of it.
+
+So we have the followin action:
+* spawn
+* kill
+* hatch
 
 It work enought well and can remaster and install Debian 8, 9, Ubuntu 17.10 and derivates.
 
