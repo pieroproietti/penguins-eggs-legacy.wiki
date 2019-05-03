@@ -11,13 +11,10 @@ Creo un punto di mount initrd e monto l'immagine:
 
 * $ mkdir initrd
 * $ cd initrd
-* $ xz -dc < /initrd.img | cpio -idmv
+* $ xz -dc < ../iso/live/initrd.img | cpio -idmv
 
-
-
-
-
-
+# per richiudere:
+* $ find . 2>/dev/null | cpio -c -o | xz -9 --format=lzma > ../iso/live/new.img
 
 
 # Welcome to the penguins-eggs wiki!
