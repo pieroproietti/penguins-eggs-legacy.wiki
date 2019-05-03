@@ -21,7 +21,12 @@ Creo un punto di mount initrd e monto l'immagine:
 
 # mount del cdrom
 * /run/media/live/
+# parametri kernel da grub,cfg in isolinux
 
+kernel @KERNELPATH@ @ROOT@ rd.live.image rd.live.check quiet
+# parametri da isolinux
+
+append initrd=initrd.img root=live:CDLABEL=Fedora-WS-Live-29-1-2 rd.live.image rd.live.check quiet
 
 # Welcome to the penguins-eggs wiki!
 
