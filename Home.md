@@ -16,6 +16,8 @@ Creo un punto di mount initrd e monto l'immagine:
 # per richiudere:
 * $ find . 2>/dev/null | cpio -c -o | xz -9 --format=lzma > ../iso/live/new.img
 
+# per visualizzare il contenuto di un initrd, si puo usare il comando lsinitrd
+* $ lsinitrd iso/live/initrd.img 
 
 # Welcome to the penguins-eggs wiki!
 
