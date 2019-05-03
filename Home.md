@@ -19,6 +19,10 @@ Creo un punto di mount initrd e monto l'immagine:
 # per visualizzare il contenuto di un initrd, si puo usare il comando lsinitrd
 * $ lsinitrd iso/live/initrd.img 
 
+# mount del cdrom
+* /run/media/live/
+
+
 # Welcome to the penguins-eggs wiki!
 
 
