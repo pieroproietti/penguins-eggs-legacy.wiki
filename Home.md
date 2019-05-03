@@ -1,4 +1,26 @@
+# Fedora work in progress
+spin-kickstarts
+
+## Montare initrd.img
+Ho copiato initrd.img e vmlinuz dal cd di Fedora e li ho posti nella root del sistema
+per rendere la configurazione similare a Debian/Ubuntu dove sono dei link a /boot/initrd e /boot/vmlinuz
+solo che qua ho utilizzato i file del cd perchè dovrebbero contenere la configurazione live, 
+fornita su Debian dal pacchetto live-boot che qua non esiste! :-(
+
+Creo un punto di mount initrd e monto l'immagine
+$ mkdir initrd
+$ cd initrd
+$ xz -dc < /initrd.img | cpio -idmv
+
+
+
+
+
+
+
+
 # Welcome to the penguins-eggs wiki!
+
 
 I'm writing a remaster system using nodejs as language, and the egg as metaphora to illustrate/explain the function.
 
