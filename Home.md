@@ -7,10 +7,11 @@ per rendere la configurazione similare a Debian/Ubuntu dove sono dei link a /boo
 solo che qua ho utilizzato i file del cd perchè dovrebbero contenere la configurazione live, 
 fornita su Debian dal pacchetto live-boot che qua non esiste! :-(
 
-Creo un punto di mount initrd e monto l'immagine
-$ mkdir initrd
-$ cd initrd
-$ xz -dc < /initrd.img | cpio -idmv
+Creo un punto di mount initrd e monto l'immagine:
+
+* $ mkdir initrd
+* $ cd initrd
+* $ xz -dc < /initrd.img | cpio -idmv
 
 
 
