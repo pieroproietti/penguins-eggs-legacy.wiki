@@ -8,7 +8,7 @@ Ultimamente grazie alla collaborazione con ufficiozero ed ai buoni uffici di fco
 
 Niente, però in confronto alla sorpresa dei brasiliani che, rintanati in casa per le note problematiche, ad un certo punto si sono ritrovati su [SempreUPdate](https://sempreupdate.com.br/penguins-eggs-utilitario-para-criar-sua-propria-distribuicao-linux/) un articolo su uova e pinguini e si sono buttati a capofitto.
 
-Le istruzioni per l'uso, il manuale utente lo trovate (qua)[https://penguins-eggs.net/book/italiano.html], in questa pagina vorrei dare le linee guida per prendere una distro tutto sommato amichevole come Debian buster cinnamon e customizzarla a piacimento. Farla vostra insomma.
+Le istruzioni per l'uso, il manuale utente lo trovate [qua](https://penguins-eggs.net/book/italiano.html), in questa pagina vorrei dare le linee guida per prendere una distro tutto sommato amichevole come Debian buster cinnamon e customizzarla a piacimento. Farla vostra insomma.
 
 Sarò breve, serviranno alcune conoscenze ma l'effetto è assicurato!
 
