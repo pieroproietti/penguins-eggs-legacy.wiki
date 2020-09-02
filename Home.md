@@ -22,6 +22,26 @@ L'installazione di Debian è diventata semplice da tempo, con calamares anche di
 ## Scaricare penguins-eggs
 Anche qua, alla fine non ci vuole molto, basta andare su sourceforge.com, cercare penguins-eggs, e cercare la cartella file, quindi packages-deb. Si fa ancora prima con un link, per cui basta cliccare [qua](https://sourceforge.net/projects/penguins-eggs/files/packages-deb/).
 
-```artisan@buster:~$ sudo apt install spice-vdagent gnome-terminal bleachbit openssh-client```
+Scegliete l'ultima versione, naturalmente compatibile con la vostra architettura, ma ormai quasi tutti sarete con macchine amd64, esiste comunque anche l'edizione per i386)
 
-Scaricate da sourc
+## Installazione di penguins-eggs
+Potete farlo a mano o in lavatrice!
+A mano aprite un terminale, andate sulla directory Scaricati e date il comando:
+
+```sudo dpkg -i eggs-``` a questo punto un bel tab vi aiuterà a finire il comando e date invio.
+
+In lavatrice, si scarica il file, lo si apre con gdebi e ci propone di installarlo.
+
+Più semplice di così!
+
+## Uso di eggs 
+Per l'uso e le funzioni di eggs rimando al manuale, qui tratteremo lo stretto indispensabile e cioè:
+
+```sudo eggs calamares```
+```sudo eggs prerequisites```
+```sudo eggs produce -vf
+
+ed avrete la vostra ISO in /home/eggs/nome-host-AA-MM-GG.iso
+
+Pronti ad utilizzarla per far ripartire un altro pc! 
+
