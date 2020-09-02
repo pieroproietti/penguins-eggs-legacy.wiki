@@ -64,5 +64,5 @@ L'utente della live si chiama **live** e la sua password è **evolution**. La st
 
 Pronti ad utilizzarla per far ripartire un altro pc, configurarla a piacimento dell'utente e riprodurla di nuovo!
 
-Un bel gioco no?
+# Un bel gioco no?
 
