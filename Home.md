@@ -1,6 +1,6 @@
 # Riflessioni
 
-Ho portato avanti questo progetto, praticamente da solo, sino ad un livello di usabilità tale da renderlo paragonabile a nomi che non osavo manco sollecitare, systemback fra tutti, refracta da cui ho preso tutto quel che ho potuto, mx-snapshot e, naturalmente il rimpianto remastersys.
+Ho portato avanti questo progetto, praticamente da solo, sino ad un livello di usabilità tale da renderlo paragonabile a nomi che non osavo manco sollecitare: systemback fra tutti, refracta da cui ho preso tutto quel che ho potuto, mx-snapshot e, naturalmente il rimpianto remastersys.
 
 Ho aggiunto anche del mio, naturalmente, così se la massima parte degli script bash ed il file di configurazione sono stati presi da refracta, il fatto di utilizzarli con typescript e oclif-dev è naturalmente una idea mia ed anche utilizzare overlayfs al posto di attendere ogni volta la copia dell'intero filesystem di origine è nata qua. 
 
