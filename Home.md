@@ -6,7 +6,7 @@ Ho aggiunto anche del mio, naturalmente, così se la massima parte degli script 
 
 Ultimamente grazie alla collaborazione con ufficiozero ed ai buoni uffici di fconidi che mi ha indicato a loro è uscita su una nota rivista italiana[Linux Freedom](https://www.lffl.org/2020/09/distro-made-in-italy-ufficio-zero-tropea-3-0.html) un articolo in cui di parla anche di del nuovo rilascio di ufficiozero ed anche di questo lavoro. E mi ha fatto enorme piacere!
 
-Niente, però in confronto alla sorpresa dei brasiliani che, rintanati in casa per le note problematiche, ad un certo punto si sono ritrovati su [SempreUPdate](https://sempreupdate.com.br/penguins-eggs-utilitario-para-criar-sua-propria-distribuicao-linux/) e si sono buttati a capofitto per un mesetto.
+Niente, però in confronto alla sorpresa dei brasiliani che, rintanati in casa per le note problematiche, ad un certo punto si sono ritrovati su [SempreUPdate](https://sempreupdate.com.br/penguins-eggs-utilitario-para-criar-sua-propria-distribuicao-linux/) un articolo su uova e pinguini e si sono buttati a capofitto.
 
 Le istruzioni per l'uso, il manuale utente lo trovate (qua)[https://penguins-eggs.net/book/italiano.html], in questa pagina vorrei dare le linee guida per prendere una distro tutto sommato amichevole come Debian buster cinnamon e customizzarla a piacimento. Farla vostra insomma.
 
