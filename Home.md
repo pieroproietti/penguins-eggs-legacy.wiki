@@ -35,13 +35,22 @@ In lavatrice, si scarica il file, lo si apre con gdebi e ci propone di installar
 Più semplice di così!
 
 ## Uso di eggs 
-Per l'uso e le funzioni di eggs rimando al manuale, qui tratteremo lo stretto indispensabile e cioè:
+Per l'uso e le funzioni di eggs rimando al (manuale)[https://penguins-eggs.net/book/italiano.html], qui tratteremo lo stretto indispensabile e cioè:
 
 ```sudo eggs calamares```
+Installazione del pacchetto dell'installer grafico calamares. 
+
 ```sudo eggs prerequisites```
+Installazione dei prerequisiti per la produzione della iso.
+
 ```sudo eggs produce -vf
+Processo di produzione della iso. Notate il flag -vf che sta per --verbose e --fast. Se volete una iso più piccola ma maggior tempo di attesa potete usare solo -v, ancora più piccola ma tempo di attesa maggiore -vc.
+
+Terminato
 
 ed avrete la vostra ISO in /home/eggs/nome-host-AA-MM-GG.iso
 
-Pronti ad utilizzarla per far ripartire un altro pc! 
+Pronti ad utilizzarla per far ripartire un altro pc, configurarla a piacimento dell'utente e riprodurla di nuovo!
+
+Un bel gioco no?
 
