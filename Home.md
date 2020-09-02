@@ -29,30 +29,38 @@ Potete farlo a mano o in lavatrice!
 
 A mano aprite un terminale, andate sulla directory Scaricati e date il comando:
 
-```sudo dpkg -i eggs-``` a questo punto un bel tab vi aiuterà a finire il comando e date invio.
+```sudo dpkg -i eggs-``` 
 
-In lavatrice, si scarica il file, lo si apre con gdebi e ci propone di installarlo.
+a questo punto un bel tab vi aiuterà a finire il comando e date invio.
+
+In lavatrice, si scarica il file, lo si apre con gdebi che ci propone di installarlo.
 
 Più semplice di così!
 
 ## Uso di eggs 
 Per l'uso e le funzioni di eggs rimando al [manuale](https://penguins-eggs.net/book/italiano.html), qui tratteremo lo stretto indispensabile e cioè:
 
+### Installazione del pacchetto dell'installer grafico calamares.
 ```sudo eggs calamares```
-Installazione del pacchetto dell'installer grafico calamares. 
 
+
+### Installazione dei prerequisiti per la produzione della iso.
 ```sudo eggs prerequisites```
-Installazione dei prerequisiti per la produzione della iso.
 
+### Processo di produzione della iso. 
 ```sudo eggs produce -vf```
 
-Processo di produzione della iso. Notate il flag -vf che sta per --verbose e --fast. 
-Se volete una iso più piccola ma maggior tempo di attesa potete usare solo -v, ancora 
-più piccola ma tempo di attesa maggiore -vc.
+Notate il flag -vf che sta per ```--verbose``` e ```--fast```.
+ 
+Se volete una iso più piccola ma maggior tempo di attesa potete usare solo -v.
 
-Terminato
+Avete tempo e la volete ancora più compressa? -vc
 
-ed avrete la vostra ISO in /home/eggs/nome-host-AA-MM-GG.iso
+# Terminato!
+
+Ora avete la vostra ISO in /home/eggs/nome-host-AA-MM-GG.iso
+
+L'utente della live si chiama **live** e la sua password è **evolution**. La stessa password è impostata anche per root.
 
 Pronti ad utilizzarla per far ripartire un altro pc, configurarla a piacimento dell'utente e riprodurla di nuovo!
 
