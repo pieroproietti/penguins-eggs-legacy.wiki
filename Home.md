@@ -44,7 +44,9 @@ Installazione del pacchetto dell'installer grafico calamares.
 Installazione dei prerequisiti per la produzione della iso.
 
 ```sudo eggs produce -vf
-Processo di produzione della iso. Notate il flag -vf che sta per --verbose e --fast. Se volete una iso più piccola ma maggior tempo di attesa potete usare solo -v, ancora più piccola ma tempo di attesa maggiore -vc.
+Processo di produzione della iso. Notate il flag -vf che sta per --verbose e --fast. 
+Se volete una iso più piccola ma maggior tempo di attesa potete usare solo -v, ancora 
+più piccola ma tempo di attesa maggiore -vc.
 
 Terminato
 
