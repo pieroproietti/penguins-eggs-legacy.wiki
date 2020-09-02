@@ -1,4 +1,4 @@
-# Oggi la famo facile... 
+# State boni se potete
 
 Ho portato avanti questo progetto, praticamente da solo, sino ad un livello di usabilità tale da renderlo paragonabile a nomi che non osavo manco sollecitare: systemback fra tutti, refracta da cui ho preso tutto quel che ho potuto, mx-snapshot e, naturalmente il rimpianto remastersys.
 
