@@ -1,4 +1,4 @@
-# State boni se potete
+# Oggi la famo facile
 
 Ho portato avanti questo progetto, praticamente da solo, sino ad un livello di usabilità tale da renderlo paragonabile a nomi che non osavo manco sollecitare: systemback fra tutti, refracta da cui ho preso tutto quel che ho potuto, mx-snapshot e, naturalmente il rimpianto remastersys.
 
@@ -65,4 +65,6 @@ L'utente della live si chiama **live** e la sua password è **evolution**. La st
 Pronti ad utilizzarla per far ripartire un altro pc, configurarla a piacimento dell'utente e riprodurla di nuovo!
 
 # Un bel gioco no?
+
+State boni se potete!
 
