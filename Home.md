@@ -2,7 +2,7 @@
 
 Ho portato avanti questo progetto, praticamente da solo, sino ad un livello di usabilità tale da renderlo paragonabile a nomi che non osavo manco sollecitare: systemback fra tutti, refracta da cui ho preso tutto quel che ho potuto, mx-snapshot e, naturalmente il rimpianto remastersys.
 
-Ho aggiunto anche del mio, naturalmente, così se la massima parte degli script bash ed il file di configurazione sono stati presi da refracta, il fatto di utilizzarli con typescript e oclif-dev è naturalmente una idea mia ed anche utilizzare overlayfs al posto di attendere ogni volta la copia dell'intero filesystem di origine è nata qua. 
+Ho aggiunto anche del mio, naturalmente, così se la massima parte degli script bash ed il file di configurazione sono stati presi da refracta, il fatto di utilizzarli con typescript e oclif-dev è naturalmente una idea mia ed anche utilizzare overlayfs al posto di attendere ogni volta la copia dell'intero filesystem di origine è nata qua. Anche l'uso di calamares e la repository locale yolk che permette l'installazione del sistema in assenza di connessione on line, sono qualcosa che con eggs è maturato nel tempo.
 
 Ultimamente grazie alla collaborazione con ufficiozero ed ai buoni uffici di fconidi che mi ha indicato a loro è uscita su una nota rivista italiana[Linux Freedom](https://www.lffl.org/2020/09/distro-made-in-italy-ufficio-zero-tropea-3-0.html) un articolo in cui di parla anche di del nuovo rilascio di ufficiozero ed anche di questo lavoro. E mi ha fatto enorme piacere!
 
@@ -40,12 +40,10 @@ Più semplice di così!
 ## Uso di eggs 
 Per l'uso e le funzioni di eggs rimando al [manuale](https://penguins-eggs.net/book/italiano.html), qui tratteremo lo stretto indispensabile e cioè:
 
-### Installazione del pacchetto dell'installer grafico calamares.
-```sudo eggs calamares```
-
-
-### Installazione dei prerequisiti per la produzione della iso.
+### Installazione dei prerequisiti per.
 ```sudo eggs prerequisites```
+
+Vi verrà chiesto se volete utilizzare calamares per l'installazione, selezionate "yes"
 
 ### Processo di produzione della iso. 
 ```sudo eggs produce -vf```
@@ -66,5 +64,4 @@ Pronti ad utilizzarla per far ripartire un altro pc, configurarla a piacimento d
 
 # Un bel gioco no?
 
-State boni se potete!
 
