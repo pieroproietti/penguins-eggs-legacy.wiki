@@ -2,7 +2,7 @@
 
 Ho portato avanti questo progetto, praticamente da solo, sino ad un livello di usabilità tale da renderlo paragonabile a nomi che non osavo manco sollecitare: systemback fra tutti, refracta da cui ho preso tutto quel che ho potuto, mx-snapshot e, naturalmente il rimpianto remastersys.
 
-Ho aggiunto anche del mio, naturalmente, così se la massima parte degli script bash ed il file di configurazione sono stati presi da refracta, il fatto di utilizzarli con typescript e oclif-dev è naturalmente una idea mia ed anche utilizzare overlayfs al posto di attendere ogni volta la copia dell'intero filesystem di origine è nata qua. Anche l'uso di calamares e la repository locale yolk che permette l'installazione del sistema in assenza di connessione on line, sono qualcosa che con eggs è maturato nel tempo.
+Ho aggiunto anche del mio, naturalmente, così se la massima parte degli script bash ed il file di configurazione sono stati presi da refracta, il fatto di utilizzarli con typescript e oclif-dev è naturalmente una idea mia ed anche utilizzare overlayfs al posto di attendere ogni volta la copia dell'intero filesystem di origine è nata qua. Così come l'uso di calamares per l'installazione e la creazione della repository locale yolk che cpntiene esclusivamente i pacchetti necessari all'installione, permettendo, quindi, che sta stessa possa avvenire in assenza di connessione internet.
 
 Ultimamente grazie alla collaborazione con ufficiozero ed ai buoni uffici di fconidi che mi ha indicato a loro è uscita su una nota rivista italiana[Linux Freedom](https://www.lffl.org/2020/09/distro-made-in-italy-ufficio-zero-tropea-3-0.html) un articolo in cui di parla anche di del nuovo rilascio di ufficiozero ed anche di questo lavoro. E mi ha fatto enorme piacere!
 
