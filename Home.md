@@ -22,7 +22,7 @@ In alternativa è possibile partire con Una immagine Devuan beowuld, Ubuntu bion
 L'installazione di Debian è diventata semplice da tempo, con calamares anche di più. Si tratta di inserire il disco, avanti, avanti, avanti... Avendo però cura di usare o una macchina virtuale o un computer sul quale potete, come dire "giocare" senza far danni.
 
 ## Scaricare penguins-eggs
-Anche qua, alla fine non ci vuole molto, basta andare su sourceforge.com, cercare penguins-eggs, e cercare la cartella file, quindi packages-deb. Si fa ancora prima con un link, per cui basta cliccare [qua](https://sourceforge.net/projects/penguins-eggs/files/packages-deb/).
+Anche qua, alla fine non ci vuole molto, basta andare su sourceforge.com, cercare penguins-eggs, e cercare la cartella file, quindi packages-deb. Si fa ancora prima con un link, per cui basta cliccare [qua](https://sourceforge.net/projects/penguins-eggs/files/DEBS/).
 
 Scegliete l'ultima versione, naturalmente compatibile con la vostra architettura, ma ormai quasi tutti sarete con macchine amd64, esiste comunque anche l'edizione per i386)
 
@@ -40,30 +40,26 @@ In lavatrice, si scarica il file, lo si apre con gdebi che ci propone di install
 Più semplice di così!
 
 ## Uso di eggs 
-Per l'uso e le funzioni di eggs rimando al [manuale](https://penguins-eggs.net/book/italiano.html), qui tratteremo lo stretto indispensabile e cioè:
+Per l'uso e le funzioni di eggs rimando al [manuale](https://penguins-eggs.net/docs/Tutorial/eggs-users-guide), qui tratteremo lo stretto indispensabile e cioè:
 
-### Installazione dei prerequisiti per.
-```sudo eggs prerequisites```
+### Installazione dei prerequisiti.
+```sudo eggs dad -d```
 
-Vi verrà chiesto se volete utilizzare calamares per l'installazione, selezionate "yes"
+### Installazione di calamares.
+```sudo eggs calamares -i```
+
 
 ### Processo di produzione della iso. 
-```sudo eggs produce -vf```
+```sudo eggs produce```
 
-Notate il flag -vf che sta per ```--verbose``` e ```--fast```.
- 
-Se volete una iso più piccola ma maggior tempo di attesa potete usare solo -v.
-
-Avete tempo e la volete ancora più compressa? -vc
+Se volete una iso più piccola ma maggior tempo di attesa potete usare --max.
 
 # Terminato!
 
-Ora avete la vostra ISO in /home/eggs/nome-host-AA-MM-GG.iso
+Ora avete la vostra ISO in /home/eggs/prefix-hostname-AA-MM-GG.iso
 
 L'utente della live si chiama **live** e la sua password è **evolution**. La stessa password è impostata anche per root.
 
 Pronti ad utilizzarla per far ripartire un altro pc, configurarla a piacimento dell'utente e riprodurla di nuovo!
 
 # Un bel gioco no?
-
-
